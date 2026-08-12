@@ -28,6 +28,7 @@ cp "$PKGS_PATH_DIR"/lerc*/Library/bin/Lerc.dll ./Library/bin/
 # cp "$PKGS_PATH_DIR"/jbig*/Library/bin/jbig.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/lcms2*/Library/bin/lcms2.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/fontconfig*/Library/bin/fontconfig-1.dll ./Library/bin/
+cp "$PKGS_PATH_DIR"/libintl*/Library/bin/intl-*.dll ./Library/bin/
 # cp "$PKGS_PATH_DIR"/expat*/Library/bin/libexpat.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/expat*/Library/bin/expat.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/expat*/Library/bin/expat.dll ./Library/bin/libexpat.dll
