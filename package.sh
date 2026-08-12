@@ -36,6 +36,7 @@ cp "$PKGS_PATH_DIR"/pixman*/Library/bin/*.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/vc14_runtime*/Library/bin/*.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/ucrt*/Library/bin/*.dll ./Library/bin/
 cp "$PKGS_PATH_DIR"/vcomp14*/Library/bin/*.dll ./Library/bin/
+cp "$PKGS_PATH_DIR"/libpsl*/Library/bin/psl-*.dll ./Library/bin/
 
 rm -rf "$PKGS_PATH_DIR"
 
